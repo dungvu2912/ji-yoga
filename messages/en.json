@@ -1,0 +1,238 @@
+{
+  "common": {
+    "language": "Language",
+    "bookClass": "Book class",
+    "error": {
+      "title": "Something went wrong",
+      "description": "We encountered an error while loading the content. Please try again later.",
+      "button": "Try again"
+    },
+    "loading": "Loading data..."
+  },
+  "HomePage": {
+    "metaTitle": "My Trầm Yoga | Finding balance in every breath",
+    "metaDescription": "Discover the journey of body-mind connection through therapeutic Yoga sessions and intensive teacher training with My Trầm.",
+    "hero": {
+      "subtitle": "Breath is life",
+      "titlePart1": "Find your balance ",
+      "titlePart2": "in every breath",
+      "description": "Discover the journey of connecting mind and body through restorative Yoga classes and intensive teacher training with My Trầm.",
+      "ctaSchedule": "View class schedule",
+      "ctaYtt": "Learn about YTT 200h",
+      "quote": "Yoga is not about touching your toes, it is what you learn on the way down."
+    },
+    "marquee": {
+      "restorative": "Restorative Yoga",
+      "balance": "Balance Yoga",
+      "ytt": "YTT 200h",
+      "students": "120+ students"
+    },
+    "classes": {
+      "subtitle": "Classes",
+      "titlePart1": "Explore your own ",
+      "titlePart2": "practice space",
+      "viewAll": "View all classes",
+      "minutes": "Mins",
+      "consult": "Request consultation",
+      "register": "Register now",
+      "allLevels": "All levels"
+    },
+    "schedule": {
+      "title": "Weekly Schedule",
+      "description": "Choose a suitable time slot to start your journey.",
+      "booked": "Registered",
+      "bookNow": "Book now"
+    },
+    "ytt": {
+      "subtitle": "Intensive Training",
+      "titlePart1": "Yoga Teacher Training ",
+      "titlePart2": "200 Hours",
+      "description": "Start your journey to become a professional Yoga teacher with dedicated guidance, structured curriculum, and a high-energy practice environment.",
+      "benefit1": "International Yoga Alliance Certificate",
+      "benefit2": "3-month practical roadmap",
+      "ctaBrochure": "Get Detailed Brochure",
+      "ctaMentor": "Chat with a Mentor",
+      "start": "Opening",
+      "fee": "Tuition",
+      "limit": "Limited size",
+      "students": "Students"
+    },
+    "about": {
+      "subtitle": "Your companion",
+      "name": "Ms. My Trầm",
+      "description": "With over 10 years of research and teaching restorative Yoga, My Trầm believes that every body is a sacred temple that needs to be cared for with understanding and compassion.",
+      "tags": ["Restorative Yoga", "Meditation", "Anatomy"],
+      "readMore": "Read more about my story",
+      "quote": "Every great change starts with a conscious breath."
+    },
+    "blog": {
+      "subtitle": "Sharing Corner",
+      "titlePart1": "Latest ",
+      "titlePart2": "articles",
+      "viewAll": "All articles",
+      "comingSoon": "Coming soon"
+    },
+    "testimonial": {
+      "quote": "Since attending Ms. My's restorative Yoga class, my chronic back pain has significantly improved. The practice space truly brings the sense of peace I've been looking for.",
+      "author": "Khanh Linh",
+      "role": "Restorative class student"
+    },
+    "newsletter": {
+      "title": "Subscribe to our newsletter",
+      "description": "Receive the latest schedule and shared articles about Yoga and a healthy lifestyle directly to your email.",
+      "placeholder": "Your email address",
+      "submit": "Send now"
+    }
+  },
+  "AboutPage": {
+    "metaTitle": "About My Trầm | Restorative Yoga & Mindfulness Journey",
+    "metaDescription": "Learn about the story, teaching philosophy, and professional journey of My Trầm on the path of spreading an organic Yoga lifestyle.",
+    "hero": {
+      "title": "Yoga is not a <italic>destination</italic>, it's a journey back to yourself.",
+      "author": "— My Trầm"
+    },
+    "story": {
+      "p1": "My journey began not in a luxurious yoga studio, but in quiet moments amidst the hustle and bustle of life. I found yoga when I was looking for a balance between my mind and body. The Organic Editorial was born as a space to share that stillness.",
+      "quote": "Every breath is an opportunity to start over. Every movement is a silent prayer sent to the body.",
+      "p2": "My teaching philosophy focuses on authenticity and organicity. I believe that every body has its own language, and the task of the instructor is to help students listen to that language instead of forcing it into predetermined patterns.",
+      "p3": "Through years of practice and teaching, I have learned that relaxation does not come from conquering difficult poses, but from accepting and embracing oneself in the present moment."
+    },
+    "philosophy": {
+      "title": "My Trầm's Philosophy",
+      "pillar1": {
+        "title": "Stillness",
+        "desc": "Creating a space for the mind to rest amidst the noise of the outside world."
+      },
+      "pillar2": {
+        "title": "Organicity",
+        "desc": "Respecting the natural development of the body and the flow of energy within you."
+      },
+      "pillar3": {
+        "title": "Mindfulness",
+        "desc": "Being fully present in every breath, every movement, and every moment of life."
+      }
+    },
+    "timeline": {
+      "title": "Professional Journey",
+      "items": [
+        {
+          "year": "2023",
+          "title": "Advanced Hatha Yoga Certification",
+          "org": "International Yoga Federation (IYF), Rishikesh"
+        },
+        {
+          "year": "2021",
+          "title": "Yoga Therapist Professional Diploma",
+          "org": "Vietnam Yoga Healthcare Academy"
+        },
+        {
+          "year": "2018",
+          "title": "YTT 200 Hours Yoga Alliance",
+          "org": "Zen Yoga International Studio"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Connect with My Trầm",
+      "description": "Whether you are a beginner or experienced, I am always here to accompany you on the journey to find balance.",
+      "button": "Send a message"
+    }
+  },
+  "ClassesPage": {
+    "metaTitle": "Class Schedule | My Trầm Yoga",
+    "metaDescription": "View the schedule for offline and online Yoga classes and weekend workshops with My Trầm.",
+    "header": {
+      "title": "Class List",
+      "description": "Find the class that fits your schedule and health goals. We offer In-person (Offline), Online, and Hybrid classes."
+    },
+    "schedule": {
+      "days": {
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday"
+      },
+      "types": {
+        "offline": "In-person",
+        "online": "Online",
+        "hybrid": "Hybrid"
+      },
+      "rooms": {
+        "roomA": "Room A",
+        "roomB": "Room B",
+        "hall": "Grand Hall",
+        "online": "Online"
+      },
+      "classNames": {
+        "intensive": "Intensive Yoga",
+        "hatha": "Hatha Yoga",
+        "yin": "Yin Yoga",
+        "therapy": "Therapy Yoga",
+        "vinyasa": "Vinyasa Flow",
+        "meditation": "Meditation & Breath",
+        "restorative": "Restorative Yoga",
+        "workshop": "Weekend Workshop"
+      },
+      "register": "Register now"
+    },
+    "consult": {
+      "title": "Need a personalized roadmap?",
+      "description": "Let My Trầm help you design an optimized 1-1 personalized training program for your health.",
+      "button": "Send request now"
+    }
+  },
+  "Nav": {
+    "classes": "Classes",
+    "blog": "Blog",
+    "ytt": "YTT 200h",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register"
+  },
+  "Footer": {
+    "description": "Originating positive energy and soul stillness through breath and movement.",
+    "linksTitle": "Links",
+    "supportTitle": "Support",
+    "contactTitle": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "newsletter": "Newsletter",
+    "address": "123 Meditation St, District 1, Ho Chi Minh City",
+    "tagline": "Walking in mindfulness."
+  },
+  "Blog": {
+    "metaTitle": "Blog | My Trầm Yoga",
+    "metaDescription": "Share knowledge about Yoga, Meditation and mindfulness lifestyle with My Trầm.",
+    "subtitle": "Inspiration & Knowledge",
+    "description": "A place to share reflections, knowledge and inspiration on your journey to connect mind and body.",
+    "featured": "Featured",
+    "readMore": "Read more",
+    "categories": {
+      "all": "All",
+      "restorative": "Restorative Yoga",
+      "balance": "Balance Yoga",
+      "breath": "Breath & Meditation",
+      "ytt": "YTT 200h",
+      "nutrition": "Nutrition",
+      "lifestyle": "Lifestyle"
+    },
+    "authorBio": "Over 10 years of experience in therapeutic Yoga and teacher training. My mission is to bring Yoga closer to everyone.",
+    "learnMore": "Learn more",
+    "newsletterTitle": "Latest Updates",
+    "newsletterDesc": "Subscribe to stay updated with the latest articles and class schedule.",
+    "subscribe": "Subscribe",
+    "popularPosts": "Popular Posts",
+    "backToBlog": "Back to Blog",
+    "tags": "Tags"
+  },
+  "Metadata": {
+    "title": "My Trầm Yoga | Finding Balance in Every Breath",
+    "description": "Experience therapeutic Yoga and professional teacher training with My Trầm."
+  }
+}

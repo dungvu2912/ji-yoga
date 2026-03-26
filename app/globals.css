@@ -1,26 +1,81 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fef9f2;
+  --foreground: #1e1b16;
+  
+  /* The Organic Editorial Colors */
+  --primary: #4a6741;
+  --on-primary: #ffffff;
+  --primary-container: #ffdcbe;
+  --on-primary-container: #2a1800;
+  
+  --secondary: #8d4e2a;
+  --on-secondary: #ffffff;
+  --secondary-container: #ffdcbe;
+  --on-secondary-container: #2a1800;
+  
+  --on-surface: #1e1b16;
+  --on-surface-variant: #4d4639;
+  
+  --surface-container-low: #f7f3e9;
+  --surface-container: #f6f2ea;
+  --surface-container-high: #f1ede4;
+  --surface-container-highest: #ebe7df;
+  --surface-bright: #fff9f1;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-bright: var(--surface-bright);
+
+  --font-headline: var(--font-newsreader);
+  --font-body: var(--font-inter);
+  --font-accent: var(--font-cormorant);
+  --font-label: var(--font-inter);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Dark mode omitted for now as requested editorial look is light-focused */
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-headline {
+  font-family: var(--font-newsreader), serif;
+}
+
+.font-body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+.font-accent {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-label {
+  font-family: var(--font-inter), sans-serif;
 }

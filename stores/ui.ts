@@ -1,0 +1,1 @@
+export const uiStorePlaceholder = true

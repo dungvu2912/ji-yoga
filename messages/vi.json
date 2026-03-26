@@ -1,0 +1,238 @@
+{
+  "common": {
+    "language": "Ngon ngu",
+    "bookClass": "Dat lop",
+    "error": {
+      "title": "Đã có lỗi xảy ra",
+      "description": "Chúng tôi gặp lỗi khi tải nội dung. Vui lòng thử lại sau.",
+      "button": "Thử lại"
+    },
+    "loading": "Đang tải dữ liệu..."
+  },
+  "HomePage": {
+    "metaTitle": "My Trầm Yoga | Tìm lại sự cân bằng trong từng hơi thở",
+    "metaDescription": "Khám phá hành trình kết nối thân - tâm qua những buổi tập Yoga trị liệu và khóa đào tạo giáo viên chuyên sâu cùng My Trầm.",
+    "hero": {
+      "subtitle": "Hơi thở là sự sống",
+      "titlePart1": "Tìm lại sự cân bằng ",
+      "titlePart2": "trong từng hơi thở",
+      "description": "Khám phá hành trình kết nối thân - tâm qua những buổi tập Yoga trị liệu và khóa đào tạo giáo viên chuyên sâu cùng My Trầm.",
+      "ctaSchedule": "Xem lịch lớp học",
+      "ctaYtt": "Tìm hiểu YTT 200h",
+      "quote": "Yoga không phải là chạm vào ngón chân, mà là những gì bạn học được trên đường đi xuống."
+    },
+    "marquee": {
+      "restorative": "Yoga Phục Hồi",
+      "balance": "Yoga Cân Bằng",
+      "ytt": "YTT 200h",
+      "students": "120+ học viên"
+    },
+    "classes": {
+      "subtitle": "Các lớp học",
+      "titlePart1": "Khám phá không gian ",
+      "titlePart2": "tập luyện của riêng bạn",
+      "viewAll": "Xem tất cả lớp học",
+      "minutes": "Phút",
+      "consult": "Yêu cầu tư vấn",
+      "register": "Đăng ký tham gia",
+      "allLevels": "Tất cả trình độ"
+    },
+    "schedule": {
+      "title": "Lịch tập trong tuần",
+      "description": "Chọn một khung giờ phù hợp để bắt đầu hành trình của bạn.",
+      "booked": "Đã đăng ký",
+      "bookNow": "Đặt chỗ ngay"
+    },
+    "ytt": {
+      "subtitle": "Khóa đào tạo chuyên sâu",
+      "titlePart1": "Yoga Teacher Training ",
+      "titlePart2": "200 Giờ",
+      "description": "Bắt đầu hành trình trở thành giáo viên Yoga chuyên nghiệp với sự dẫn dắt tận tâm, giáo trình bài bản và môi trường thực hành giàu năng lượng.",
+      "benefit1": "Chứng chỉ Quốc tế Yoga Alliance",
+      "benefit2": "Lộ trình 3 tháng thực chiến",
+      "ctaBrochure": "Nhận Brochure Chi Tiết",
+      "ctaMentor": "Trò chuyện với Mentor",
+      "start": "Khai giảng",
+      "fee": "Học phí",
+      "limit": "Sĩ số giới hạn",
+      "students": "Học viên"
+    },
+    "about": {
+      "subtitle": "Người đồng hành cùng bạn",
+      "name": "Ms. My Trầm",
+      "description": "Với hơn 10 năm nghiên cứu và giảng dạy Yoga trị liệu, My Trầm tin rằng cơ thể mỗi người là một ngôi đền thiêng liêng cần được chăm sóc bằng sự thấu hiểu và lòng trắc ẩn.",
+      "tags": ["Yoga Phục Hồi", "Thiền Định", "Giải Phẫu Học"],
+      "readMore": "Đọc thêm về câu chuyện của tôi",
+      "quote": "Mọi thay đổi lớn lao đều bắt đầu từ một hơi thở có ý thức."
+    },
+    "blog": {
+      "subtitle": "Góc chia sẻ",
+      "titlePart1": "Bài viết ",
+      "titlePart2": "mới nhất",
+      "viewAll": "Tất cả bài viết",
+      "comingSoon": "Sắp ra mắt"
+    },
+    "testimonial": {
+      "quote": "Từ khi theo học lớp Yoga Phục Hồi của cô My, chứng đau lưng kinh niên của tôi đã cải thiện rõ rệt. Không gian tập luyện thực sự mang lại cảm giác bình yên mà tôi hằng tìm kiếm.",
+      "author": "Khánh Linh",
+      "role": "Học viên lớp Phục Hồi"
+    },
+    "newsletter": {
+      "title": "Đăng ký nhận tin từ Trầm",
+      "description": "Nhận lịch tập mới nhất và các bài viết chia sẻ về Yoga, lối sống lành mạnh trực tiếp qua Email của bạn.",
+      "placeholder": "Địa chỉ email của bạn",
+      "submit": "Gửi ngay"
+    }
+  },
+  "AboutPage": {
+    "metaTitle": "Về My Trầm | Hành trình Yoga Phục hồi & Chánh niệm",
+    "metaDescription": "Tìm hiểu về câu chuyện, triết lý giảng dạy và hành trình chuyên môn của My Trầm trên con đường lan tỏa lối sống Yoga hữu cơ.",
+    "hero": {
+      "title": "Yoga không phải là <italic>đích đến</italic>, mà là hành trình quay về với chính mình.",
+      "author": "— My Trầm"
+    },
+    "story": {
+      "p1": "Hành trình của tôi bắt đầu không phải từ một phòng tập yoga sang trọng, mà từ những khoảnh khắc tĩnh lặng giữa nhịp sống hối hả. Tôi tìm thấy yoga khi bản thân đang tìm kiếm một sự cân bằng giữa tâm trí và cơ thể. The Organic Editorial ra đời như một không gian để chia sẻ sự tĩnh lặng đó.",
+      "quote": "Từng hơi thở là một cơ hội để bắt đầu lại. Từng chuyển động là một lời cầu nguyện thầm lặng gửi đến cơ thể.",
+      "p2": "Triết lý giảng dạy của tôi tập trung vào tính nguyên bản và sự hữu cơ. Tôi tin rằng mỗi cơ thể đều có ngôn ngữ riêng, và nhiệm vụ của người hướng dẫn là giúp học viên lắng nghe ngôn ngữ đó thay vì ép buộc nó vào những khuôn mẫu định sẵn.",
+      "p3": "Qua nhiều năm tu tập và giảng dạy, tôi đã đúc kết được rằng sự thư thái không đến từ việc chinh phục những tư thế khó, mà đến từ sự chấp nhận và bao dung với chính mình ngay tại thời điểm hiện tại."
+    },
+    "philosophy": {
+      "title": "Triết lý của My Trầm",
+      "pillar1": {
+        "title": "Sự Tĩnh Lặng",
+        "desc": "Kiến tạo không gian để tâm trí được nghỉ ngơi giữa sự ồn ào của thế giới bên ngoài."
+      },
+      "pillar2": {
+        "title": "Tính Hữu Cơ",
+        "desc": "Tôn trọng sự phát triển tự nhiên của cơ thể và dòng chảy năng lượng bên trong bạn."
+      },
+      "pillar3": {
+        "title": "Chánh Niệm",
+        "desc": "Hiện diện trọn vẹn trong từng hơi thở, từng động tác và từng khoảnh khắc của cuộc sống."
+      }
+    },
+    "timeline": {
+      "title": "Hành trình chuyên môn",
+      "items": [
+        {
+          "year": "2023",
+          "title": "Advanced Hatha Yoga Certification",
+          "org": "International Yoga Federation (IYF), Rishikesh"
+        },
+        {
+          "year": "2021",
+          "title": "Yoga Therapist Professional Diploma",
+          "org": "Vietnam Yoga Healthcare Academy"
+        },
+        {
+          "year": "2018",
+          "title": "YTT 200 Hours Yoga Alliance",
+          "org": "Zen Yoga International Studio"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Kết nối cùng My Trầm",
+      "description": "Dù bạn là người mới bắt đầu hay đã có kinh nghiệm, tôi luôn ở đây để đồng hành cùng bạn trên hành trình tìm lại sự cân bằng.",
+      "button": "Gửi lời nhắn"
+    }
+  },
+  "ClassesPage": {
+    "metaTitle": "Lịch lớp học | My Trầm Yoga",
+    "metaDescription": "Xem lịch các lớp học Yoga trực tiếp, trực tuyến và các workshop cuối tuần cùng My Trầm.",
+    "header": {
+      "title": "Danh sách Lớp học",
+      "description": "Tìm kiếm lớp học phù hợp với khung giờ và mục tiêu sức khỏe của bạn. Chúng tôi cung cấp các lớp học Trực tiếp (Offline), Trực tuyến (Online) và Kết hợp (Hybrid)."
+    },
+    "schedule": {
+      "days": {
+        "monday": "Thứ Hai",
+        "tuesday": "Thứ Ba",
+        "wednesday": "Thứ Tư",
+        "thursday": "Thứ Năm",
+        "friday": "Thứ Sáu",
+        "saturday": "Thứ Bảy",
+        "sunday": "Chủ Nhật"
+      },
+      "types": {
+        "offline": "Offline",
+        "online": "Online",
+        "hybrid": "Hybrid"
+      },
+      "rooms": {
+        "roomA": "Phòng A",
+        "roomB": "Phòng B",
+        "hall": "Hội Trường",
+        "online": "Online"
+      },
+      "classNames": {
+        "intensive": "Yoga Chuyên Sâu",
+        "hatha": "Hatha Yoga",
+        "yin": "Yin Yoga",
+        "therapy": "Yoga Trị Liệu",
+        "vinyasa": "Vinyasa Flow",
+        "meditation": "Thiền & Hơi Thở",
+        "restorative": "Yoga Phục Hồi",
+        "workshop": "Workshop Cuối Tuần"
+      },
+      "register": "Đăng ký tham gia"
+    },
+    "consult": {
+      "title": "Bạn cần tư vấn lộ trình riêng?",
+      "description": "Hãy để My Trầm giúp bạn thiết kế một chương trình tập luyện cá nhân hóa 1-1 tối ưu nhất cho sức khỏe của bạn.",
+      "button": "Gửi yêu cầu ngay"
+    }
+  },
+  "Nav": {
+    "classes": "Lớp học",
+    "blog": "Blog",
+    "ytt": "YTT 200h",
+    "about": "Về tôi",
+    "contact": "Liên hệ",
+    "login": "Đăng nhập",
+    "register": "Đăng ký"
+  },
+  "Footer": {
+    "description": "Nơi khơi nguồn năng lượng tích cực và sự tĩnh tại trong tâm hồn thông qua hơi thở và sự chuyển động.",
+    "linksTitle": "Liên kết",
+    "supportTitle": "Hỗ trợ",
+    "contactTitle": "Liên hệ",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "faq": "Câu hỏi thường gặp",
+    "contact": "Liên hệ",
+    "newsletter": "Bản tin",
+    "address": "123 Đường Thiền Định, Quận 1, TP. Hồ Chí Minh",
+    "tagline": "Bước đi trong chánh niệm."
+  },
+  "Blog": {
+    "metaTitle": "Blog | My Trầm Yoga",
+    "metaDescription": "Chia sẻ kiến thức về Yoga, Thiền định và lối sống tỉnh thức cùng My Trầm.",
+    "subtitle": "Cảm hứng & Kiến thức",
+    "description": "Nơi chia sẻ những suy ngẫm, kiến thức và nguồn cảm hứng trên hành trình kết nối thân - tâm của bạn.",
+    "featured": "Nổi bật",
+    "readMore": "Đọc tiếp",
+    "categories": {
+      "all": "Tất cả",
+      "restorative": "Yoga Phục Hồi",
+      "balance": "Yoga Cân Bằng",
+      "breath": "Hơi Thở & Thiền",
+      "ytt": "YTT 200h",
+      "nutrition": "Dinh Dưỡng",
+      "lifestyle": "Lối Sống"
+    },
+    "authorBio": "Hơn 10 năm kinh nghiệm trong lĩnh vực Yoga trị liệu và đào tạo giáo viên. Sứ mệnh của tôi là mang Yoga đến gần hơn với mọi người.",
+    "learnMore": "Tìm hiểu thêm",
+    "newsletterTitle": "Nhận tin mới nhất",
+    "newsletterDesc": "Đăng ký để không bỏ lỡ những bài viết và lịch tập mới nhất.",
+    "subscribe": "Đăng ký",
+    "popularPosts": "Bài viết phổ biến",
+    "backToBlog": "Quay lại Blog",
+    "tags": "Thẻ"
+  },
+  "Metadata": {
+    "title": "My Trầm Yoga | Tìm lại sự cân bằng trong từng hơi thở",
+    "description": "Trải nghiệm Yoga trị liệu và đào tạo giáo viên chuyên nghiệp cùng My Trầm."
+  }
+}
